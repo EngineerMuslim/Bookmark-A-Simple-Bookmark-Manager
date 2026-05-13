@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bookmark – A Simple Bookmark Manager</title>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <!-- <span class="logo-icon">B</span>
+        <span class="logo-text">BOOKMARK</span> -->
+        <img src="./images/logo-bookmark.svg" alt="Book Mark Logo">
+      </a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#features">FEATURES</a>
+        <a href="#download">PRICING</a>
+        <a href="#faq">CONTACT</a>
+        <!-- <a href="#" class="btn btn-outline-red">LOGIN</a> -->
+    <button class="btn btn-outline-red">LOGIN</button>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- MOBILE NAV OVERLAY -->
+  <div class="mobile-nav-overlay" id="mobileNav">
+    <div class="mobile-nav-inner">
+      <div class="mobile-nav-header">
+        <a href="#" class="logo logo-white">
+                     <img src="./images/logo-bookmark.svg" alt="Book Mark Logo">
+          <span class="logo-icon">B</span>
+          <span class="logo-text">BOOKMARK</span>
+
+        </a>
+        <button class="close-btn" id="closeNav">&#10005;</button>
+      </div>
+      <hr class="nav-divider" />
+      <nav class="mobile-nav-links">
+        <a href="#features">FEATURES</a>
+        <a href="#download">PRICING</a>
+        <a href="#faq">CONTACT</a>
+        <a href="#" class="btn btn-outline-white">LOGIN</a>
+      </nav>
+      <div class="mobile-nav-social">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+        </svg>
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-image-mobile">
+        <img src="./images/illustration-hero.svg" alt="Illustration Hero">
+      </div>
+      <div class="hero-text">
+        <h1>A Simple Bookmark<br>Manager</h1>
+        <p>A clean and simple interface to organize your favourite websites. Open a new browser tab and see your sites
+          load instantly. Try it for free.</p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary">Get it on Chrome</a>
+          <a href="#" class="btn btn-outline">Get it on Firefox</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="./images/illustration-hero.svg" alt="Illustration Hero">
+       <!-- <div class="box"></div> -->
+        <!-- <div class="hero-blob"></div>
+        <div class="browser-mockup">
+          <div class="browser-bar">
+            <span class="dot"></span>
+            <div class="url-bar"></div>
+            <span class="dot"></span>
+          </div>
+          <div class="browser-body">
+            <div class="sidebar">
+              <div class="bm-item"><span class="circle orange"></span><div class="line"></div></div>
+              <div class="bm-item"><span class="circle teal"></span><div class="line"></div></div>
+              <div class="bm-item"><span class="circle purple"></span><div class="line"></div></div>
+              <div class="bm-item"><span class="circle red"></span><div class="line"></div></div>
+            </div>
+            <div class="content-panel">
+              <div class="line-block"></div>
+              <div class="line-block short"></div>
+              <div class="line-block"></div>
+              <div class="line-block short"></div>
+              <div class="line-block"></div>
+            </div>
+          </div>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <h2>Features</h2>
+      <p class="section-subtitle">Our aim is to make it quick and easy for you to access your favourite websites. Your
+        bookmarks sync between your devices so you can access them on the go.</p>
+
+      <div class="tab-nav">
+        <button class="tab-btn active" data-tab="0">Simple Bookmarking</button>
+        <button class="tab-btn" data-tab="1">Speedy Searching</button>
+        <button class="tab-btn" data-tab="2">Easy Sharing</button>
+      </div>
+
+      <div class="tab-panels">
+
+        <!-- Tab 1 -->
+        <div class="tab-panel active" data-panel="0">
+          <div class="tab-content-inner">
+            <div class="tab-illustration tab-illustration-1">
+              <img src="./images/illustration-features-tab-1.svg" alt="illustration feature">
+            </div>
+            <!-- 
+              <div class="blob-bg"></div>
+              <div class="browser-mockup dark">
+                <div class="browser-bar dark-bar">
+                  <span class="dot dark-dot"></span>
+                  <div class="dark-url"></div>
+                  <span class="dot dark-dot"></span>
+                </div>
+                <div class="browser-body">
+                  <div class="sidebar light">
+                    <div class="bm-item"><span class="circle orange"></span><div class="line"></div></div>
+                    <div class="bm-item"><span class="circle teal"></span><div class="line"></div></div>
+                    <div class="bm-item"><span class="circle purple"></span><div class="line"></div></div>
+                    <div class="bm-item"><span class="circle red"></span><div class="line"></div></div>
+                  </div>
+                  <div class="content-panel">
+                    <div class="line-block"></div>
+                    <div class="line-block short"></div>
+                    <div class="line-block"></div>
+                    <div class="line-block short"></div>
+                  </div>
+                </div>
+              </div>
+            </div> -->
+            <div class="tab-text">
+              <h3>Bookmark in one click</h3>
+              <p>Organize your bookmarks however you like. Our simple drag-and-drop interface gives you complete control
+                over how you manage your favourite sites.</p>
+              <a href="#" class="btn btn-primary">More Info</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2 -->
+        <div class="tab-panel" data-panel="1">
+          <div class="tab-content-inner">
+            <div class="tab-illustration tab-illustration-2">
+              <img src="./images/illustration-features-tab-2.svg" alt="illustration feature">
+            </div>
+
+            <!-- 
+              <div class="blob-bg"></div>
+              <div class="search-mockup">
+                <div class="search-list">
+                  <div class="search-item"><span class="circle blue"></span><div class="line"></div></div>
+                  <div class="search-item"><span class="circle blue"></span><div class="line short"></div></div>
+                  <div class="search-item"><span class="circle blue"></span><div class="line"></div></div>
+                  <div class="search-item"><span class="circle blue"></span><div class="line short"></div></div>
+                  <div class="search-item"><span class="circle blue"></span><div class="line"></div></div>
+                </div>
+                <div class="magnifier">
+                  <div class="mag-glass">
+                    <div class="mag-inner">
+                      <span class="circle red sm"></span>
+                      <div class="line short"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div> -->
+            <div class="tab-text">
+              <h3>Intelligent search</h3>
+              <p>Our powerful search feature will help you find saved sites in no time at all. No need to trawl through
+                all of your bookmarks.</p>
+              <a href="#" class="btn btn-primary">More Info</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3 -->
+        <div class="tab-panel" data-panel="2">
+          <div class="tab-content-inner">
+            <div class="tab-illustration tab-illustration-3">
+              <img src="./images/illustration-features-tab-3.svg" alt="illustration feature">
+              <!-- <div class="blob-bg"></div>
+              <div class="share-mockup">
+                <div class="share-list">
+                  <div class="share-item"></div>
+                  <div class="share-item"></div>
+                  <div class="share-item"></div>
+                  <div class="share-item"></div>
+                </div>
+                <div class="phone-mockup">
+                  <div class="phone-screen">
+                    <div class="phone-header"></div>
+                    <div class="phone-content">
+                      <div class="line-block"></div>
+                      <div class="line-block short"></div>
+                    </div>
+                  </div>
+                </div>
+              </div> -->
+            </div>
+            <div class="tab-text">
+              <h3>Share your bookmarks</h3>
+              <p>Easily share your bookmarks and collections with others. Create a shareable link that you can send at
+                the click of a button.</p>
+              <a href="#" class="btn btn-primary">More Info</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section class="download" id="download">
+    <div class="container">
+      <h2>Download the extension</h2>
+      <p class="section-subtitle">We've got more browsers in the pipeline. Please do let us know if you've got a
+        favourite you'd like us to prioritize.</p>
+
+      <div class="browser-cards">
+        <div class="browser-card">
+          <div class="browser-icon">
+            <img src="./images/logo-chrome.svg" alt="chrome">
+            <!-- <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="48" fill="#4285F4"/>
+              <circle cx="50" cy="50" r="20" fill="white"/>
+              <path d="M50 2 A48 48 0 0 1 91.6 26 L70.4 38 A26 26 0 0 0 50 24 Z" fill="#EA4335"/>
+              <path d="M91.6 26 A48 48 0 0 1 91.6 74 L70.4 62 A26 26 0 0 0 70.4 38 Z" fill="#FBBC05"/>
+              <path d="M91.6 74 A48 48 0 0 1 8.4 74 L29.6 62 A26 26 0 0 0 70.4 62 Z" fill="#34A853"/>
+              <circle cx="50" cy="50" r="16" fill="white"/>
+            </svg> -->
+          </div>
+          <h4>Add to Chrome</h4>
+          <p class="min-ver">Minimum version 62</p>
+          <!-- <div class="card-dots"><span></span><span></span><span></span></div> -->
+          <img src="./images/bg-dots.svg" alt="dots" class="dash">
+          <a href="#" class="btn btn-primary btn-full">Add &amp; Install Extension</a>
+        </div>
+
+        <div class="browser-card featured">
+          <div class="browser-icon">
+            <img src="./images/logo-firefox.svg" alt="fire fox">
+            <!-- <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="48" fill="#FF7139"/>
+              <circle cx="50" cy="40" r="24" fill="#FF980E"/>
+              <circle cx="50" cy="40" r="14" fill="#00AACC"/>
+              <circle cx="50" cy="40" r="8" fill="#002C4E"/>
+            </svg> -->
+          </div>
+          <h4>Add to Firefox</h4>
+          <p class="min-ver">Minimum version 55</p>
+          <!-- <div class="card-dots"><span></span><span></span><span></span></div> -->
+          <img src="./images/bg-dots.svg" alt="dots"class="dash">
+          <a href="#" class="btn btn-primary btn-full">Add &amp; Install Extension</a>
+        </div>
+        <div class="browser-card card-3" >
+          <div class="browser-icon opera">
+            <img src="./images/logo-opera.svg" alt="opera">
+            <!-- <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="48" fill="#fff" stroke="#eee" stroke-width="2"/>
+              <ellipse cx="50" cy="50" rx="28" ry="36" fill="#FF1B2D"/>
+              <ellipse cx="50" cy="50" rx="18" ry="36" fill="#FF4E64"/>
+              <ellipse cx="50" cy="50" rx="10" ry="36" fill="white"/>
+            </svg> -->
+          </div>
+          <h4>Add to Opera</h4>
+          <p class="min-ver">Minimum version 46</p>
+          <img src="./images/bg-dots.svg" alt="dots"class="dash">
+          <!-- <div class="card-dots"><span></span><span></span><span></span></div> -->
+          <a href="#" class="btn btn-primary btn-full">Add &amp; Install Extension</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+ <section class="faq" id="faq">
+    <div class="container">
+      <h2>Frequently Asked Questions</h2>
+      <p class="section-subtitle">Here are some of our FAQs. If you have any other questions you'd like answered please feel free to email us.</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            What is Bookmark?
+            <span class="faq-icon">
+              <svg viewBox="0 0 18 12" fill="none"><path d="M1 1l8 8 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros. Nullam malesuada erat ut turpis. Suspendisse urna nibh, viverra non, semper suscipit, posuere a, pede.</p>
+          </div>
+        </div>
+
+        <div class="faq-item open">
+          <button class="faq-question">
+            How can I request a new browser?
+            <span class="faq-icon open">
+              <svg viewBox="0 0 18 12" fill="none"><path d="M1 11l8-8 8 8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer open">
+            <p>Vivamus luctus eros aliquet convallis ultrices. Mauris augue massa, ultrices non ligula. Suspendisse imperdiet. Vivamus luctus eros aliquet convallis ultrices. Mauris augue massa, ultrices non ligula. Suspendisse imperde tVivamus luctus eros aliquet convallis ultrices. Mauris augue massa, ultrices non ligula. Suspendisse imperdiet.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Is there a mobile app?
+            <span class="faq-icon">
+              <svg viewBox="0 0 18 12" fill="none"><path d="M1 1l8 8 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            What about other Chromium browsers?
+            <span class="faq-icon">
+              <svg viewBox="0 0 18 12" fill="none"><path d="M1 1l8 8 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Donec odio. Quisque volutpat mattis eros.</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="#" class="btn btn-primary faq-btn">More Info</a>
+    </div>
+  </section>
+
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container">
+      <p class="newsletter-eyebrow">35,000+ ALREADY JOINED</p>
+      <h2>Stay up-to-date with what<br>we're doing</h2>
+      <form class="newsletter-form" id="newsletter-form">
+        <div class="input-wrapper">
+          <input type="email" id="email-input" placeholder="Enter Your Email Address .." />
+          <span class="input-error" id="email-error">Whoops, make sure it's an email</span>
+        </div>
+        <button type="submit" class="btn btn-red NEWSLETTER">Contact Us</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="logo-footer">
+         <a href="#" class="logo logo-white">
+        <!-- <span class="logo-icon">B</span>
+        <span class="logo-text">BOOKMARK</span> -->
+        <img src="./images/logo-bookmark.svg"alt="BookMark">
+        <span class="logo-text">BOOKMARK</span> 
+      </a>
+      </div>
+     <div class="footer-Links">
+           <nav class="footer-links">
+        <a href="#features">FEATURES</a>
+        <a href="#download">PRICING</a>
+        <a href="#faq">CONTACT</a>
+      </nav>
+     </div>
+ 
+    </div>
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </a>
+        <a href="#" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script/main.js"></script>
+</body>
+
+</html>
